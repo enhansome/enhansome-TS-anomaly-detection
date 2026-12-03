@@ -248,7 +248,7 @@
             "open_issues": 214,
             "owner": "yzhao062",
             "repo": "pyod",
-            "stars": 10113,
+            "stars": 10112,
             "topics": [
               "agentic-ai",
               "anomaly-detection",
@@ -286,7 +286,7 @@
             "language": "Python",
             "license": "BSD-2-Clause",
             "last_commit": "2026-10-06T00:36:17Z",
-            "open_issues": 50,
+            "open_issues": 51,
             "owner": "deepcharles",
             "repo": "ruptures",
             "stars": 2128,
@@ -774,8 +774,8 @@
             "id": 269500695,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-01T18:49:18Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-03T02:19:28Z",
+            "open_issues": 1,
             "owner": "selimfirat",
             "repo": "pysad",
             "stars": 323,
@@ -872,7 +872,7 @@
             "open_issues": 20,
             "owner": "khundman",
             "repo": "telemanom",
-            "stars": 1208,
+            "stars": 1209,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -903,7 +903,7 @@
             "open_issues": 20,
             "owner": "khundman",
             "repo": "telemanom",
-            "stars": 1208,
+            "stars": 1209,
             "topics": [
               "anomaly-detection",
               "deep-learning",
@@ -939,10 +939,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T15:09:46Z",
-                "open_issues": 234,
+                "open_issues": 235,
                 "owner": "unit8co",
                 "repo": "darts",
-                "stars": 9605,
+                "stars": 9612,
                 "topics": [
                   "anomaly-detection",
                   "data-science",
@@ -999,7 +999,7 @@
                 "open_issues": 500,
                 "owner": "awslabs",
                 "repo": "gluonts",
-                "stars": 5267,
+                "stars": 5268,
                 "topics": [
                   "artificial-intelligence",
                   "aws",
@@ -1033,7 +1033,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-19T16:43:05Z",
-                "open_issues": 71,
+                "open_issues": 72,
                 "owner": "alkaline-ml",
                 "repo": "pmdarima",
                 "stars": 1741,
@@ -1064,10 +1064,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-24T16:58:22Z",
-                "open_issues": 476,
+                "open_issues": 477,
                 "owner": "meta",
                 "repo": "prophet",
-                "stars": 20521,
+                "stars": 20530,
                 "topics": [
                   "forecasting",
                   "python",
@@ -1123,7 +1123,7 @@
                 "open_issues": 73,
                 "owner": "facebookresearch",
                 "repo": "Kats",
-                "stars": 6518,
+                "stars": 6519,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:40:52.632Z"
@@ -1226,11 +1226,11 @@
                 "id": 156401841,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T08:11:38Z",
-                "open_issues": 2943,
+                "last_commit": "2026-12-02T09:11:23Z",
+                "open_issues": 2947,
                 "owner": "sktime",
                 "repo": "sktime",
-                "stars": 10109,
+                "stars": 10114,
                 "topics": [
                   "ai",
                   "anomaly-detection",
@@ -1340,7 +1340,7 @@
                 "open_issues": 21,
                 "owner": "jakobrunge",
                 "repo": "tigramite",
-                "stars": 1748,
+                "stars": 1751,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:40:52.632Z"
@@ -1389,8 +1389,8 @@
                 "id": 90264407,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T14:51:25Z",
-                "open_issues": 97,
+                "last_commit": "2026-12-02T13:44:02Z",
+                "open_issues": 100,
                 "owner": "tslearn-team",
                 "repo": "tslearn",
                 "stars": 3197,
@@ -1593,7 +1593,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:14:56.305Z",
+    "last_updated": "2026-12-03T05:30:48.509Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of tools & datasets for anomaly detection on time-series data.",
